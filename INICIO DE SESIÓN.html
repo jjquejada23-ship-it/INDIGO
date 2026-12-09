@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio Sesión</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+</head>
+<body>
+
+  <nav class="deep-purple darken-4">
+    <div class="nav-wrapper container">
+      <a href="VIDEO JUEGOS.html" class="brand-logo left">
+        <i class="material-icons left">sports_esports</i>IndigoGame
+      </a>
+      <ul class="right">
+        <li><a href="OFERTA.html">Oferta</a></li>
+        <li><a href="NOVEDADES.html">Novedades</a></li>
+        <li>
+          <a href="#modal-login" class="modal-trigger btn waves-effect waves-light deep-purple accent-2" style="border-radius: 6px;">
+            Inicio de Sesión
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container" style="margin-top: 30px;">
+
+    <div id="aviso-acceso" class="card-panel" style="border-radius: 12px; padding: 28px;">
+      <h4 style="margin-top: 0; font-weight: 700;" class="deep-purple-text text-darken-4">INICIO DE SESIÓN</h4>
+      <p class="grey-text text-darken-1">
+        Selecciona <strong>Inicio de Sesión</strong> en la barra superior </p>
+      <a href="#modal-login" class="modal-trigger btn waves-effect waves-light deep-purple darken-4" style="border-radius: 6px; margin-top: 8px;">
+        Inicio de Sesión
+      </a>
+    </div>
+
+    
+    <div id="seccion-panel" class="card-panel" style="display: none; border-radius: 12px; padding: 28px;">
+      <div class="row valign-wrapper" style="margin-bottom: 12px; flex-wrap: wrap;">
+        <div class="col s12 m8">
+          <h4 style="margin: 0; font-weight: 700;" class="deep-purple-text text-darken-4">Listado</h4>
+          <p class="grey-text" style="margin: 4px 0 0;">Registros.</p>
+        </div>
+        <div class="col s12 m4 right-align" style="margin-top: 10px;">
+          <button type="button" id="btn-abrir-registro" class="btn waves-effect waves-light deep-purple accent-2" style="border-radius: 6px;">
+            <i class="material-icons left">person_add</i>Formulario de Registro
+          </button>
+        </div>
+      </div>
+
+      <table class="highlight responsive-table" style="margin-top: 16px;">
+        <thead>
+          <tr>
+            <th>Nombre completo</th>
+            <th>Documento</th>
+            <th>Correo electrónico</th>
+            <th>Usuario</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-tabla">
+          <tr>
+            <td>Juan David Quejada</td>
+            <td>1000000001</td>
+            <td>jjquejada23@gmail.com</td>
+            <td>jquejada</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+
+    
+    <div id="seccion-registro" class="card-panel" style="display: none; border-radius: 12px; padding: 28px; margin-top: 24px;">
+      <h4 style="margin-top: 0; font-weight: 700;" class="deep-purple-text text-darken-4">Formulario de Registro</h4>
+
+      <form id="form-registro">
+        <div class="row">
+          <div class="input-field col s12 m6">
+            <input id="reg-nombre" type="text" required>
+            <label for="reg-nombre">Nombre completo</label>
+          </div>
+
+          <div class="input-field col s12 m6">
+            <input id="reg-documento" type="text" required>
+            <label for="reg-documento">Documento de identificación</label>
+          </div>
+
+          <div class="input-field col s12 m6">
+            <input id="reg-correo" type="email" required>
+            <label for="reg-correo">Correo electrónico</label>
+          </div>
+
+          <div class="input-field col s12 m6">
+            <input id="reg-usuario" type="text" required>
+            <label for="reg-usuario">Usuario</label>
+          </div>
+
+          <div class="input-field col s12 m6">
+            <input id="reg-password" type="password" required>
+            <label for="reg-password">Contraseña</label>
+          </div>
+
+          <div class="input-field col s12 m6">
+            <input id="reg-confirm-password" type="password" required>
+            <label for="reg-confirm-password">Confirmación de contraseña</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn waves-effect waves-light deep-purple darken-4" style="border-radius: 6px;">
+          <i class="material-icons left">save</i>Guardar registro
+        </button>
+        <button type="button" id="btn-cancelar-registro" class="btn-flat waves-effect" style="margin-left: 8px;">
+          Ocultar
+        </button>
+      </form>
+    </div>
+
+  </div>
+
+  
+  <div id="modal-login" class="modal" style="border-radius: 12px; max-width: 440px;">
+    <div class="modal-content">
+      <h5 style="margin-top: 0; font-weight: 700;" class="deep-purple-text text-darken-4">Inicio de Sesión</h5>
+      <form id="form-login">
+        <div class="input-field">
+          <i class="material-icons prefix">person</i>
+          <input id="login-usuario" type="text" required>
+          <label for="login-usuario">Usuario o correo</label>
+        </div>
+        <div class="input-field">
+          <i class="material-icons prefix">lock</i>
+          <input id="login-password" type="password" required>
+          <label for="login-password">Contraseña</label>
+        </div>
+        <div class="right-align" style="margin-top: 20px;">
+          <button type="button" class="modal-close btn-flat">Cancelar</button>
+          <button type="submit" class="btn waves-effect waves-light deep-purple darken-4" style="border-radius: 6px;">
+            Ingresar
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      M.AutoInit();
+
+      const modalElem = document.getElementById('modal-login');
+      const modalInstance = M.Modal.getInstance(modalElem);
+
+      const formLogin = document.getElementById('form-login');
+      const avisoAcceso = document.getElementById('aviso-acceso');
+      const seccionPanel = document.getElementById('seccion-panel');
+
+      const btnAbrirRegistro = document.getElementById('btn-abrir-registro');
+      const btnCancelarRegistro = document.getElementById('btn-cancelar-registro');
+      const seccionRegistro = document.getElementById('seccion-registro');
+      const formRegistro = document.getElementById('form-registro');
+      const cuerpoTabla = document.getElementById('cuerpo-tabla');
+
+      
+      formLogin.addEventListener('submit', function (e) {
+        e.preventDefault();
+        modalInstance.close();
+        avisoAcceso.style.display = 'none';
+        seccionPanel.style.display = 'block';
+        M.toast({ html: 'Acceso concedido. Listado cargado.' });
+      });
+
+      
+      btnAbrirRegistro.addEventListener('click', function () {
+        seccionRegistro.style.display = 'block';
+        seccionRegistro.scrollIntoView({ behavior: 'smooth' });
+      });
+
+      btnCancelarRegistro.addEventListener('click', function () {
+        seccionRegistro.style.display = 'none';
+      });
+
+      
+      formRegistro.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        const nombre = document.getElementById('reg-nombre').value.trim();
+        const documento = document.getElementById('reg-documento').value.trim();
+        const correo = document.getElementById('reg-correo').value.trim();
+        const usuario = document.getElementById('reg-usuario').value.trim();
+        const password = document.getElementById('reg-password').value;
+        const confirmPassword = document.getElementById('reg-confirm-password').value;
+
+        if (password !== confirmPassword) {
+          M.toast({ html: 'Las contraseñas no coinciden' });
+          return;
+        }
+
+        const fila = document.createElement('tr');
+        fila.innerHTML = `
+          <td>${nombre}</td>
+          <td>${documento}</td>
+          <td>${correo}</td>
+          <td>${usuario}</td>
+        `;
+        cuerpoTabla.appendChild(fila);
+
+        formRegistro.reset();
+        M.updateTextFields();
+        M.toast({ html: 'Registro agregado a la tabla' });
+      });
+    });
+  </script>
+</body>
+</html>

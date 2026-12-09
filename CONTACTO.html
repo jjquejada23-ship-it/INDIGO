@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - IndigoGame</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+</head>
+<body>
+  <ul id="dropdown-menu" class="dropdown-content">
+    <li><a href="SOBRE NOSOTROS.html"><i class="material-icons left">info</i>Sobre Nosotros</a></li>
+    <li><a href="INICIO DE SESIÓN.html"><i class="material-icons left">person</i>Inicio de Sesión</a></li>
+    <li class="divider"></li>
+    <li><a href="CONTACTO.html"><i class="material-icons left">mail</i>Contacto</a></li>
+  </ul>
+
+  <nav class="deep-purple darken-4">
+    <div class="nav-wrapper container">
+      <a href="VIDEO JUEGOS.html" class="brand-logo left"><i class="material-icons left">sports_esports</i>IndigoGame</a>
+      <ul class="right">
+        <li><a href="OFERTA.html">Oferta</a></li>
+        <li><a href="NOVEDADES.html">Novedades</a></li>
+        <li><a class="dropdown-trigger btn-floating pulse deep-purple accent-2" href="#!" data-target="dropdown-menu"><i class="material-icons">menu</i></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container" style="margin-top: 30px; max-width: 700px;">
+    <div class="card-panel" style="border-radius: 12px; padding: 30px;">
+      <h4 style="margin-top: 0; font-weight: 700;" class="deep-purple-text text-darken-4">Contáctanos</h4>
+      <p class="grey-text">¿Tienes dudas sobre algún combo o disponibilidad? Escríbenos y te responderemos pronto.</p>
+
+      <form onsubmit="event.preventDefault(); M.toast({html: 'Mensaje enviado correctamente'});">
+        <div class="input-field">
+          <i class="material-icons prefix">person</i>
+          <input id="nombre" type="text" required>
+          <label for="nombre">Tu nombre</label>
+        </div>
+        <div class="input-field">
+          <i class="material-icons prefix">email</i>
+          <input id="correo" type="email" required>
+          <label for="correo">Correo electrónico</label>
+        </div>
+        <div class="input-field">
+          <i class="material-icons prefix">chat</i>
+          <textarea id="mensaje" class="materialize-textarea" required></textarea>
+          <label for="mensaje">¿En qué podemos ayudarte?</label>
+        </div>
+        <button type="submit" class="btn waves-effect waves-light deep-purple darken-4" style="width: 100%; border-radius: 6px;">
+          Enviar mensaje
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => M.AutoInit());</script>
+</body>
+</html>>
